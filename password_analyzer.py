@@ -2,8 +2,8 @@ import math
 
 password = input("Enter password: ")
 
-password = len(password)
-entropy = length * math.log2(92)
+length = len(password)
+entropy = length * math.log2(94)
 
 print("Length:", length)
 print("Entropy:", entropy)
