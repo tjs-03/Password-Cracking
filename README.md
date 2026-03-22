@@ -52,7 +52,7 @@ password_project/
 
 Step 1: Clone Repository
 
-git clone https://github.com/your-username/password_project.git
+git clone https://github.com/tjs-03/password_project.git
 cd password_project
 
 Step 2: Run Hash Generator
